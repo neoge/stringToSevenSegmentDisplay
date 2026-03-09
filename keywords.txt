@@ -1,0 +1,4 @@
+stringToSevenSegmentDisplay	KEYWORD1
+stringToSegments	KEYWORD2
+getSegmentCode	KEYWORD2
+getCharCode	KEYWORD2
