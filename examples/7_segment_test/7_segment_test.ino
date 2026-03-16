@@ -133,9 +133,9 @@ void loop() {
 		// Decimal points act as colon separators: "14.32." -> 14:32:
 		String timeStr;
 		if(seconds % 2 == 0) {
-			timeStr = hh + mm + ss;
-		} else {
 			timeStr = hh + "." + mm + "." + ss;
+		} else {
+			timeStr = hh + mm + ss;
 		}
 		disp.stringToSegments(timeStr);
 		Serial.println(" -> " + timeStr);
