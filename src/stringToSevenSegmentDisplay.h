@@ -1,6 +1,8 @@
 #ifndef stringToSevenSegmentDisplay_h
 #define stringToSevenSegmentDisplay_h
 
+#include <Arduino.h>
+
 #ifndef REVERSE_STRINGS
 #define REVERSE_STRINGS 0
 #endif
